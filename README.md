@@ -18,7 +18,7 @@ New Nintendo 3DS LLをPCのリモートパッド（Stream Deck風）にするプ
 
 はじめ方は、ZIPを展開してから、下の「PC側のセットアップ」と「3DS側のセットアップ」の順に進めてください。初心者向けの手順は、ZIPの中の `docs/GUIDE_BEGINNER.md` にもあります。
 
-紹介記事（note）：公開後にリンクを追記予定です。
+紹介記事（note）：[New 3DS LLを「Stream Deck」にしてみた](https://note.com/aoi_avent/n/nd335c3438925)
 
 ## 現在の状態（2026-11-27）
 
